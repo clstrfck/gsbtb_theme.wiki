@@ -24,12 +24,13 @@
 * projectApplyToPerson()
 
 # Todos
-define data model
-mock client data (php data structures, what the tool library is supposed to be providing)
-wordpress pluging gsbtb
-	render lists (list type (org/project), limit)
-	render form (is there wp api for that?)
-	accept results
-	forward to tool library
-mock api (json files)
-tool library (php wrapper of api) (config: api location, use mock api option)
+0 set up basic, empty theme
+1 define data model
+2 mock client data (php data structures, what the tool library is supposed to be providing)
+3 wordpress pluging gsbtb
+	* render lists (list type (org/project), limit)
+	* render form (is there wp api for that?)
+	* accept results
+	* forward to tool library
+4 mock api (json files)
+5 tool library (php wrapper of api) (config: api location, use mock api option)

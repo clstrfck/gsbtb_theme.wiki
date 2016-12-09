@@ -1,0 +1,35 @@
+# Names
+functions namespace: gsbtb (i.e. gsbtb_...)
+theme name: gsbtb_theme
+
+# Functionality
+## Print lists
+> getPersons(limit)
+> getProjects(limit)
+
+## Show details
+> getPerson(id)
+> getProject(id)
+
+## Add listing (person and organisation)
+render form
+> addPerson()
+> addProject()
+take in submitted form
+forward to tool library
+show feedback (rendered page? forward to wp page?)
+
+## Apply
+> personApplyToProject()
+> projectApplyToPerson()
+
+# Todos
+define data model
+mock client data (php data structures, what the tool library is supposed to be providing)
+wordpress pluging gsbtb
+	render lists (list type (org/project), limit)
+	render form (is there wp api for that?)
+	accept results
+	forward to tool library
+mock api (json files)
+tool library (php wrapper of api) (config: api location, use mock api option)

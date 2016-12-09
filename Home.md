@@ -1,27 +1,27 @@
 # Names
-functions namespace: gsbtb (i.e. gsbtb_...)
-theme name: gsbtb_theme
+* functions namespace: gsbtb (i.e. gsbtb_...)
+* theme name: gsbtb_theme
 
 # Functionality
 ## Print lists
-> getPersons(limit)
-> getProjects(limit)
+* getPersons(limit)
+* getProjects(limit)
 
 ## Show details
-> getPerson(id)
-> getProject(id)
+* getPerson(id)
+* getProject(id)
 
 ## Add listing (person and organisation)
-render form
-> addPerson()
-> addProject()
-take in submitted form
-forward to tool library
-show feedback (rendered page? forward to wp page?)
+1 render form
+  * addPerson()
+  * addProject()
+2 take in submitted form
+3 forward to tool library
+4 show feedback (rendered page? forward to wp page?)
 
 ## Apply
-> personApplyToProject()
-> projectApplyToPerson()
+* personApplyToProject()
+* projectApplyToPerson()
 
 # Todos
 define data model

@@ -25,12 +25,12 @@
 
 # Todos
 0 set up basic, empty theme
-1 define data model
-2 mock client data (php data structures, what the tool library is supposed to be providing)
-3 wordpress pluging gsbtb
-	* render lists (list type (org/project), limit)
-	* render form (is there wp api for that?)
-	* accept results
-	* forward to tool library
-4 mock api (json files)
-5 tool library (php wrapper of api) (config: api location, use mock api option)
+0 define data model
+0 mock client data (php data structures, what the tool library is supposed to be providing)
+0 wordpress pluging gsbtb
+  * render lists (list type (org/project), limit)
+  * render form (is there wp api for that?)
+  * accept results
+  * forward to tool library
+0 mock api (json files)
+0 tool library (php wrapper of api) (config: api location, use mock api option)
